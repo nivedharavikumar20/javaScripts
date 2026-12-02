@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>exercise3</title>
+  </head>
+  <body>
+    <input placeholder="Enter your name" class="js-name-input" onkeyup="
+    pressKey(event);
+    ">
+    
+    <p class="js-name"></p>
+    <button onclick="
+        displayName();
+    ">submit</button>
+    <script>
+        function displayName(){
+            const inputElement=document.querySelector('.js-name-input');
+            document.querySelector('.js-name').innerHTML=inputElement.value;
+        }
+        function pressKey(event){
+            console.log(event.key);
+            if(event.key === 'Enter'){
+                displayName();
+            }
+        }
+    </script>
+  </body>   
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>objects</title>
+  </head>
+  <body>
+    <script>
+      let product1={
+        Name: 'basketball',
+        price: 2095
+      };
+
+      let product2={
+        Name: 'basketball',
+        price: 1000
+      }
+
+      function isSameProduct(product1, product2){
+        if(product1.Name===product2.Name&&product1.price===product2.price){
+            return true;
+        }else{
+            return false;
+        }
+      }
+
+      console.log(isSameProduct(product1,  product2));
+    </script>
+  </body>
+</html>

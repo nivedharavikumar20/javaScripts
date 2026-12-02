@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>12 exercise5e</title>
+  </head>
+  <body>
+    <button onclick="
+      displayMessage();
+    " class="js-button"
+    >Add to cart</button>
+
+    <p class="button-message"></p>
+    <script>
+      let timeout2;
+        function displayMessage(){
+          const message = document.querySelector('.button-message');
+
+          message.innerHTML = 'added';
+
+          clearTimeout(timeout2);
+
+          timeout2 = setTimeout(function(){
+            message.innerHTML = '';
+          }, 2000);
+        }
+    </script>
+  </body>
+</html>

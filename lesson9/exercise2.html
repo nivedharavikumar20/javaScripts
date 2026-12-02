@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>exercise2</title>
+  </head>
+  <body>
+    <button onclick="
+        pickChose('heads');
+    ">heads</button>
+    <button onclick="
+        pickChose('tails');
+    ">tails</button>
+
+    <p class="js-pick"></p>
+   <script>
+   function pickChose(playgame){
+    if(playgame==='heads'){
+        document.querySelector('.js-pick').innerHTML='you chose:heads';
+    }else if(playgame==='tails'){
+        document.querySelector('.js-pick').innerHTML='you chose:tails';
+    }
+   }
+   </script>
+  </body>   
+</html>

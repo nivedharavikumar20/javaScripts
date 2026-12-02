@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>exercise16r</title>
+    <style>
+        
+    </style>
+  </head>
+  <body>
+    <script>
+        const nums = [];
+        let count = 0;
+        function removeEgg(foods){
+            for(let i=0; i<foods.length; i++){
+                if(foods[i] === 'egg'){
+                    count++;
+                    if(count <= 2){
+                        continue;
+                    }
+                    
+                }
+                
+                nums.push(foods[i]);
+                console.log(nums);
+            }
+        }
+        removeEgg(['egg', 'apple','egg', 'egg', 'ham']);
+    </script>
+  </body>
+</html>

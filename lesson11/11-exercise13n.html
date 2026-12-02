@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>11-exercise13n</title>
+  </head>
+  <body>
+    <script>
+        function countWords(array){
+            const product = {};
+            let countApple = 0;
+            let countGrape = 0;
+            for(let i=0;i<array.length;i++){
+              const name = array[i];
+              if(product[name]){
+                product[name]++;
+              }else{
+                product[name] = 1;
+              }
+            }
+            return product;
+        }
+        console.log(countWords(['apple', 'grape', 'apple', 'apple']));
+    </script>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>12 exercise3c</title>
+  </head>
+  <body>
+    <button onclick="
+      changeButton();
+    " class="js-button"
+    >start</button>
+    <script>
+        function changeButton(){
+          let change = document.querySelector('.js-button');
+
+          setTimeout(function(){
+            console.log(change.innerHTML);
+          }, 1000);
+
+          if(change.innerHTML === 'Finished'){
+            change.innerHTML = 'start';
+          }
+          else{
+            change.innerHTML = 'Finished';
+          }
+        }
+    </script>
+  </body>
+</html>

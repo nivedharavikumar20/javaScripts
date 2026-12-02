@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>12 exercise4d</title>
+  </head>
+  <body>
+    <button onclick="
+      changeButton();
+    " class="js-button"
+    >start</button>
+    <script>
+        function changeButton(){
+
+          let button = document.querySelector('.js-button');
+          button.innerHTML = 'loading';
+          
+          setTimeout(function(){
+            button.innerHTML = 'Finished';
+            console.log(button);
+          }, 1000);
+
+          
+        }
+    </script>
+  </body>
+</html>

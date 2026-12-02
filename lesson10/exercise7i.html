@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="/style/10-exercise5i.css">
+  </head>
+  <body class="body">
+
+    <p class="js-calculation"></p>
+    
+    <p>
+      <button class="button-style" onclick="
+       updateCalculation('1');
+      ">1</button>
+
+      <button class="button-style" onclick="
+        updateCalculation('2');
+      ">2</button>
+
+      <button class="button-style" onclick="
+        updateCalculation('3');
+      ">3</button>
+
+      <button class="symbol-color-button" onclick="
+        updateCalculation('+');
+      ">+</button>
+    </p>
+
+    <p>
+      <button class="button-style" onclick="
+        updateCalculation('4');
+      ">4</button>
+
+      <button class="button-style" onclick="
+        updateCalculation('5');
+      ">5</button>
+
+      <button class="button-style" onclick="
+        updateCalculation('6');
+      ">6</button>
+
+      <button class="symbol-color-button" onclick="
+        updateCalculation('-');
+      ">-</button>
+    </p>
+
+    <p>
+      <button class="button-style" onclick="
+        updateCalculation('7');
+      ">7</button>
+
+      <button class="button-style" onclick="
+        updateCalculation('8');
+      ">8</button>
+
+      <button class="button-style" onclick="
+        updateCalculation('9');
+      ">9</button>
+
+      <button class="symbol-color-button" onclick="
+        updateCalculation('*');
+      ">*</button>
+    </p>
+
+    <p>
+      <button class="button-style" onclick="
+        updateCalculation('0');
+      ">0</button>
+
+      <button class="symbol-dot-button" onclick="
+        updateCalculation('.');
+      ">.</button>
+
+      <button class="symbol-equal-button" onclick="
+        calculation = eval(calculation);
+        displayCalculation();
+      ">=</button>
+
+      <button class="symbol-color-button" onclick="
+        updateCalculation('/');
+      ">/</button>
+    </p>
+
+    <p>
+      <button class="button-style" onclick="
+        calculation = '';
+        localStorage.setItem('calculation', calculation);
+        displayCalculation();
+      ">Clear</button>
+    </p>
+
+    <script src="/scripts/10-exercise5i.js"></script>
+  </body>
+</html>

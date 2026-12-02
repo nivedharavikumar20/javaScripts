@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>exercise 11b</title>
+  </head>
+  <body>
+
+    <script>
+
+      function arraySwap(array){
+        const lastValue = array.length-1;
+        const firstValue = array[0];
+
+        array[0] = lastValue;
+        array[lastValue] = firstValue;
+
+        return array;
+      }
+      console.log(arraySwap([1, 20, 22, 24, 5]));
+      console.log(arraySwap(['hi','hello','good']));
+    </script>
+  </body>
+</html>

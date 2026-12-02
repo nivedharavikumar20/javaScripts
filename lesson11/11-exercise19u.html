@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>exercise19u</title>
+    <style>
+        
+    </style>
+  </head>
+  <body>
+    <script>
+        const foods = ['egg', 'apple','egg', 'egg', 'ham'];
+        
+        function removeEgg(foods){
+            const result = [];
+            let count = 0;
+            const foodsCopy = foods.slice();
+            foodsCopy.reverse();
+
+            for(let i=0; i<foodsCopy.length; i++){
+                if(foodsCopy[i] === 'egg'){
+                    count++;
+                    if(count <= 2){
+                        continue;
+                    }
+                }
+                
+                result.push(foodsCopy[i]);
+                console.log(result);
+            }
+            result.reverse();
+            
+            return result;
+        }
+        console.log(foods);
+        console.log(removeEgg(foods));
+    </script>
+  </body>
+</html>
